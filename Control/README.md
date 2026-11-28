@@ -43,7 +43,7 @@ flowchart TB
     L --> B
     %% mermaid-flow:pos F=658,471 G=490,471 H=322,471 I=154,471 A=341,100 B=188,100 C=265,212 D=559,212 E=624,100 J=406,324 Z=494,100 K=406,642 L=403,761
 ```
-In addition, the circuit also consists of the register signal controller and zero-detection circuits.
+In addition, the circuit also consists of the register signal controller and zero-detection circuits. The control logic effectively functions as the flags register for the computer.
 
 ```mermaid
 flowchart TB
@@ -75,8 +75,8 @@ flowchart TB
     E --> M
     %% mermaid-flow:pos A=262,331 B=430,335 C=430,173 D=432,71 E=515,467 F=60,667 G=170,667 H=280,667 I=390,667
 ```
-## Control Word Pinout
-![Control Word Pinout](../pictures/Header%20Pinout.png)
+## Control word pinout
+![Control Word Pinout](../pictures/Header%20pinout.png)
 
 ## Mistakes & Corrections
 ![](Pasted%20image%2020261128070126.png)
